@@ -14,6 +14,17 @@ thrusterPlaybackRate: 0..1.0
 ### Plane Schema
 
 ```
+// Graphics
+
+// Behaviour
+turnFactor: ..
+accelFactor: ..
+maxSpeed: ..
+minSpeed: ..
+brakeFactor: ..
+energyLight: ..
+collections: [..]
+
 // Sound
 killVolume: 0..1.0
 thrusterPlaybackRate: 0..1.0
